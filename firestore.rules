@@ -1,0 +1,31 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper function to check if the user is signed in
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Helper function to check if the user is the owner of the document
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    // Rules for the 'users' collection
+    match /users/{userId} {
+      allow read, write: if isSignedIn() && isOwner(userId);
+    }
+
+    // Rules for the 'tasks' collection
+    match /tasks/{taskId} {
+      // Users can only read, update, or delete their own tasks
+      // Based on the 'userId' field in the task document
+      allow read, update, delete: if isSignedIn() && isOwner(resource.data.userId);
+
+      // Users can create a task if they are signed in and setting themselves as the owner
+      allow create: if isSignedIn() && isOwner(request.resource.data.userId);
+    }
+  }
+}

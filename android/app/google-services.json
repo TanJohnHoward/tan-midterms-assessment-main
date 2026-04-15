@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "393022870345",
+    "project_id": "ntc-flutter-app-6089a",
+    "storage_bucket": "ntc-flutter-app-6089a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393022870345:android:ddcf7acb43be2cdca50098",
+        "android_client_info": {
+          "package_name": "com.example.strm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsobaQCdIQB196frA3pLrzFoGnGPF-FCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393022870345:android:9bf3ded36bd425e3a50098",
+        "android_client_info": {
+          "package_name": "com.ntc.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsobaQCdIQB196frA3pLrzFoGnGPF-FCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
